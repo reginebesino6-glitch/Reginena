@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>MY PROGRESS!</title>
+     <link rel="stylesheet" type="text.css">
+</head>
+<body>
+  
+      <style>
+    
+    body {
+      background-color: black;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+   
+    h1, h2, h3, h4 {
+      color: aquamarine;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: black;
+      width: 90%;
+      max-width: 1000px;
+    }
+
+    th, td {
+      border: 2px solid black;
+      padding: 10px;
+      background-color: gray;
+      color: black;
+    }
+
+    th {
+      background-color: skyblue;
+      font-weight: bold;
+    }
+
+    
+    img {
+      border-radius: 10px;
+      margin: 10px;
+      box-shadow: 0 0 10px black;
+    }
+
+    
+    video, audio {
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px black;
+    }
+
+    
+    form {
+      margin-top: 30px;
+      background: blac;
+      display: inline-block;
+      padding: 20px 30px;
+      border-radius: 15px;
+      text-align: left;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    label {
+      display: inline-block;
+      width: 150px;
+      margin-bottom: 5px;
+      color: aquamarine;
+    }
+
+    input, textarea {
+      margin-bottom: 10px;
+      padding: 8px;
+      border: 1px solid #555;
+      border-radius: 5px;
+      width: 200px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      width: auto;
+    }
+
+    button {
+      background-color: aquamarine;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #00d4aa;
+    }
+
+    p {
+      width: 80%;
+      margin: 10px auto;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 15px;
+      border-radius: 10px;
+    }
+  {
+      background: linear-gradient(135deg, #222, #444, #222);
+      font-family: "Poppins", Arial, sans-serif;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+      animation: gradientShift 10s ease infinite;
+      background-size: 200% 200%;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    
+    h1, h2, h3, h4 {
+      color: aquamarine;
+      text-shadow: 0 0 10px aquamarine, 0 0 20px cyan;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px aquamarine; }
+      to { text-shadow: 0 0 25px aquamarine, 0 0 40px cyan; }
+    }
+
+    
+    table {
+      margin: 30px auto;
+      border-collapse: collapse;
+      background-color: rgba(255, 255, 255, 0.1);
+      width: 90%;
+      max-width: 1000px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #555;
+      color: white;
+      transition: 0.3s;
+    }
+
+    th {
+      background-color: aquamarine;
+      color: black;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    tr:hover td {
+      background-color: rgba(255,255,255,0.2);
+      transform: scale(1.02);
+    }
+
+    
+    img {
+      border-radius: 15px;
+      margin: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+
+    img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px aquamarine;
+    }
+
+    video, audio {
+      margin: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px black;
+    }
+
+    form {
+      margin: 40px auto;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 25px 40px;
+      border-radius: 20px;
+      width: 80%;
+      max-width: 500px;
+      box-shadow: 0 0 25px rgba(0, 255, 200, 0.3);
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      color: aquamarine;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 5px;
+      margin-bottom: 10px;
+      background-color: #2b2b2b;
+      color: white;
+    }
+
+    input:focus, textarea:focus {
+      outline: 2px solid aquamarine;
+      background-color: #333;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      background-color: aquamarine;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #00d4aa;
+      transform: scale(1.05);
+    }
+
+    
+    p {
+      width: 80%;
+      margin: 20px auto;
+      line-height: 1.7;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.6);
+      border-top: 2px solid aquamarine;
+      color: aquamarine;
+      font-size: 14px;
+      text-align: center;
+    }
+  
+  </style>
+</head>
+
+<body>
+    
+    <h1> Hi! THIS IS MY WEBSITE</h1>
+</body>
+</html>
+
+<table bgcolor="black" border="10px">
+    <tr bgcolor="skyblue">
+        <th width="150px">First Name:</th>
+        <th width="150px">Last Name:</th>
+        <th width="150px">Course:</th>
+        <th width="150px">Year:</th>
+        <th width="150px">My Favorite Kpop Idol:</th>
+        <th width="150px">My Favorite Movies:</th>
+        <th width="150px">My Favorite Food:</th> 
+
+</tr>
+<tr bgcolor="lightgrey" align="center">
+<td>Regine</td>
+<td>Besino</td>
+<td>BSIT</td>
+<td>2nd</td>
+<td>ENHYPEN</td>
+<td>LOVELY RUNNER</td>
+<td>SHRIMP</td>
+</tr>
+<h2> My Picture </h2>
+
+<img src="c:\Users\Acer Notebook\Downloads\SHAREit\V2237\photo\6d0d939d394c38dcbecdadae91bd4a51_0(1).jpeg" alt=""height="200"width="100">
+
+<p> Hi! its me regine besino from upper bonga bacacay albay and im already 19 years old and i love to play some games and i love to watch movies like kdrama.
+  Playing music is my calm,and i feel like im alone that my mind is clear no stress.I hope you like my website!!!
+  </p>
+
+
+</table>
+
+<h2>PICTRE OF MY IDOL</h2>
+
+<img src="op.jpg" alt=""height="200"width="200">
+<img src="image.png" alt=""height="200"width="200">
+
+
+<h3>VIDEO OF MY KPOP IDOL</h3>
+
+<video controls="" src="bb0f1fe139631f2f58fb9cdc8f1811f5(1).mp4" alt=""height="200"width="200"></video>
+
+<h4>My Music Taste</h4>
+
+<audio controls>
+  <source src="c:\Users\Acer Notebook\Downloads\SHAREit\V2237\music\Aziz Hedra Somebody s Pleasure Official Music Video(1).mp3" type="audio/mp3">
+</audio>
+
+  <h1>My Favorites</h1>
+  <form>
+    <div>
+      <label for="fname">First Name:</label>
+      <input type="text" id="fname" placeholder="First Name..." required>
+    </div>
+    <div>
+      <label for="mname">Middle Name:</label>
+      <input type="text" id="mname" placeholder="Middle Name..." required>
+    </div>
+    <div>
+      <label for="lname">Last Name:</label>
+      <input type="text" id="lname" placeholder="Last Name..." required>
+    </div>
+    <div>
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" placeholder="Email..." required>
+    </div>
+
+    <div>
+      <span>Favorite K-pop:</span><br>
+      <label><input type="radio" name="kpop" value="bts" required> BTS</label>
+      <label><input type="radio" name="kpop" value="enhypen" required> ENHYPEN</label>
+    </div>
+
+    <div>
+      <label>Hobbies:</label><br>
+      <label><input type="checkbox"> Reading</label>
+      <label><input type="checkbox"> Listening to Music</label>
+      <label><input type="checkbox"> Walking</label>
+    </div>
+
+    <div>
+      <span>Your Favorite Song:</span><br>
+      <label><input type="radio" name="song" value="aphrodite" required> Aphrodite</label>
+      <label><input type="radio" name="song" value="saksi ang langit" required> Saksi ang Langit</label>
+      <label><input type="radio" name="song" value="dream girl" required> Dream Girl</label>
+    </div>
+
+    <div>
+      <label for="app">Approved:</label>
+      <input type="checkbox" id="app" required>
+    </div>
+
+    <div>
+      <textarea rows="4" cols="40" placeholder="Write something..."></textarea>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
+
+        
+
+    </form>   
+    <br>
+
+<head>
+    <title>Progress 4</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body bgcolor="skyblue">
+  <style>
+    h1{
+      color:aquamarine;
+    }
+    h2{
+      color:aquamarine;
+    }
+    h3{
+      color: aquamarine ;
+    }
+    h4{
+      color: aquamarine ;
+    }
+    </style>
+
+
+  
+</body>
+</html>
+
+    
+
+    
